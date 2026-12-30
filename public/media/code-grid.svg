@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300">
+  <defs>
+    <style>
+      text { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; fill: #9CC8FF; }
+      path { stroke: #9CC8FF; stroke-opacity: 0.10; stroke-width: 1; fill: none; }
+    </style>
+  </defs>
+  <g>
+  <path d="M0 0 H480" />
+  <path d="M0 24 H480" />
+  <path d="M0 48 H480" />
+  <path d="M0 72 H480" />
+  <path d="M0 96 H480" />
+  <path d="M0 120 H480" />
+  <path d="M0 144 H480" />
+  <path d="M0 168 H480" />
+  <path d="M0 192 H480" />
+  <path d="M0 216 H480" />
+  <path d="M0 240 H480" />
+  <path d="M0 264 H480" />
+  <path d="M0 288 H480" />
+  <path d="M0 312 H480" />
+  <path d="M0 0 V300" />
+  <path d="M24 0 V300" />
+  <path d="M48 0 V300" />
+  <path d="M72 0 V300" />
+  <path d="M96 0 V300" />
+  <path d="M120 0 V300" />
+  <path d="M144 0 V300" />
+  <path d="M168 0 V300" />
+  <path d="M192 0 V300" />
+  <path d="M216 0 V300" />
+  <path d="M240 0 V300" />
+  <path d="M264 0 V300" />
+  <path d="M288 0 V300" />
+  <path d="M312 0 V300" />
+  <path d="M336 0 V300" />
+  <path d="M360 0 V300" />
+  <path d="M384 0 V300" />
+  <path d="M408 0 V300" />
+  <path d="M432 0 V300" />
+  <path d="M456 0 V300" />
+  <path d="M480 0 V300" />
+  </g>
+  <g>
+  <text x="0" y="22" fill-opacity="1">const boda = { learn, build, ship };</text>
+  <text x="34" y="46" fill-opacity="0.75">function start() { return new Journey(); }</text>
+  <text x="12" y="70" fill-opacity="0.88"><div className=&quot;grid&quot;> ... </div></text>
+  <text x="48" y="94" fill-opacity="1">if (curious) { begin(); }</text>
+  <text x="6" y="118" fill-opacity="0.75">npm run build &amp;&amp; npm run start</text>
+  <text x="26" y="142" fill-opacity="0.88">export default function Page() {}</text>
+  <text x="60" y="166" fill-opacity="1">for (const day of days) { code(day); }</text>
+  <text x="0" y="190" fill-opacity="0.75">SELECT * FROM skills WHERE practice = true;</text>
+  <text x="40" y="214" fill-opacity="0.88">git commit -m &quot;first step&quot;</text>
+  <text x="18" y="238" fill-opacity="1">while (!done) { try { learn(); } catch {} }</text>
+  <text x="54" y="262" fill-opacity="0.75">class Developer extends Human {}</text>
+  <text x="8" y="286" fill-opacity="0.88">{ &quot;future&quot;: &quot;yours&quot; }</text>
+  </g>
+</svg>
