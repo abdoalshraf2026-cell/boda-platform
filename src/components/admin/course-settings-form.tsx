@@ -298,7 +298,7 @@ export function CourseSettingsForm({
               dir="ltr"
               value={values.payWallet}
               onChange={(event) => set("payWallet", event.target.value)}
-              placeholder="01147915795"
+              placeholder="01xxxxxxxxx"
             />
           </div>
           <div>

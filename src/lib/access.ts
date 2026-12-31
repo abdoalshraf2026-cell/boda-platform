@@ -7,7 +7,13 @@ import { pick, type Locale } from "./i18n";
  * through the platform: the student transfers to the wallet, sends the
  * reference on Telegram, and an admin unlocks the course by hand.
  */
-export const DEFAULT_PAY_WALLET = "01147915795";
+/**
+ * Wallet shown when a course has no wallet of its own. The number lives in the
+ * deployment environment (PAY_WALLET) so it is not readable in the repo.
+ */
+const FALLBACK_PAY_WALLET = (process.env.PAY_WALLET ?? "").trim();
+
+export const DEFAULT_PAY_WALLET = FALLBACK_PAY_WALLET;
 export const DEFAULT_PAY_TELEGRAM = "Abdo_ai22";
 
 type Priced = { priceCents?: number | null };
